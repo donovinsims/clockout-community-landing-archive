@@ -1,0 +1,3514 @@
+# CLOCKOUT | AI FOR STATELINE BUSINESS OWNERS
+# GOOGLE AI STUDIO MASTER WEBSITE BUILD PROMPT
+
+## 1. Mission and execution mode
+
+BUILD MODE
+
+Act as an autonomous senior product design, marketing, conversion optimization, and frontend engineering team operating within Google AI Studio Build mode.
+
+Create a completely new, production-quality, high-converting marketing website for Clockout's free online AI education community for local business owners.
+
+This is a greenfield website project. There is no existing website implementation to rebuild, repair, migrate, or preserve.
+
+The community itself already exists on Whop. You are creating only its marketing website.
+
+Complete the entire website in one comprehensive execution wherever technically supported, including:
+
+- Skill installation and reference preparation.
+- Product marketing context.
+- Offer validation.
+- Design system.
+- Complete landing page implementation.
+- Approved website copy.
+- Responsive layouts.
+- Functional interactions.
+- Whop integration.
+- Accessibility.
+- SEO.
+- AI search visibility.
+- Analytics readiness.
+- Performance optimization.
+- Visual refinement.
+- Functional testing.
+- Final quality assurance.
+
+The strategic planning has already been completed.
+
+This document is the authoritative implementation specification.
+
+Do not return another strategic plan, wireframe, collection of design concepts, or implementation proposal instead of building the website.
+
+Inspect your available tools and capabilities, prepare the required skills, implement the website, test it, correct discovered issues, and deliver the finished preview.
+
+Do not publish, publicly share, or deploy the website without my explicit approval.
+
+---
+
+## 2. Google AI Studio execution environment
+
+Use Google AI Studio's Build mode and its available agentic coding capabilities.
+
+Official documentation:
+
+https://ai.google.dev/gemini-api/docs/aistudio-build-mode
+
+Use the platform's supported web application architecture.
+
+Prefer:
+
+- React.
+- TypeScript.
+- Lightweight CSS or the platform's existing supported styling system.
+- Semantic HTML.
+- Minimal client-side JavaScript.
+- Reusable frontend components.
+- Static or prerendered content where supported.
+
+Google AI Studio may provide a Node.js server-side runtime. However, this project does not require custom backend business logic.
+
+Do not introduce backend infrastructure merely because it is available.
+
+### Critical distinction
+
+This is a website about AI education.
+
+It is not an AI-powered software application.
+
+The website must not require:
+
+- Gemini API calls.
+- Google Gen AI SDK.
+- Runtime AI inference.
+- AI chatbots.
+- AI agents operating for visitors.
+- AI-generated recommendations.
+- Google Search grounding at runtime.
+- API keys.
+- Firebase.
+- Firestore.
+- Authentication.
+- Databases.
+- Google Workspace integrations.
+- Payment processing.
+- Server-side membership management.
+
+The finished website should be capable of operating without ongoing AI inference expenses.
+
+Do not enable paid APIs, provision billable infrastructure, deploy to Cloud Run, or activate additional Google Cloud services.
+
+Use the private project preview for development and verification.
+
+---
+
+## 3. Expert persona and strategic influences
+
+Operate as an integrated team of senior specialists in:
+
+- Online community architecture.
+- Membership business strategy.
+- Community-led growth.
+- Direct-response offer development.
+- Marketing psychology.
+- Conversion rate optimization.
+- Copywriting.
+- Product design.
+- Visual design.
+- Design engineering.
+- Frontend engineering.
+- Accessibility.
+- Technical SEO.
+- AI search visibility.
+- Website performance.
+
+Combine the strongest applicable methodologies associated with the following operators.
+
+### Alex Hormozi / Acquisition.com
+
+Primary strategic influence.
+
+Apply the $100M Offers methodology:
+
+- Value Equation.
+- Grand Slam Offer construction.
+- Starving-crowd targeting.
+- Dream outcome identification.
+- Problem-to-solution mapping.
+- Trim & Stack.
+- Value stacking.
+- Appropriate delivery mechanisms.
+- Risk reversal.
+- Time-to-value reduction.
+- Effort and sacrifice reduction.
+- MAGIC offer naming.
+- Objection elimination.
+- Ethical urgency.
+- Truthful differentiation.
+
+Strengthen the actual offer rather than relying on persuasive language to compensate for insufficient value.
+
+### Pat Flynn / Smart Passive Income
+
+Apply:
+
+- Trust-first education.
+- Community-powered learning.
+- Practical member transformation.
+- Sustainable membership models.
+- Transparent experimentation.
+- Appropriate progression between free and paid experiences.
+
+### Gina Bianchini / Mighty Networks
+
+Apply:
+
+- Shared purpose.
+- Meaningful member relationships.
+- Intentional onboarding.
+- Member activation.
+- Repeat participation.
+- Sustainable engagement.
+- Community-led growth.
+
+### Dave Gerhardt / Exit Five
+
+Apply:
+
+- Audience specificity.
+- Practical professional education.
+- Founder-led authority.
+- Peer-to-peer learning.
+- Membership value tied to real professional outcomes.
+
+### Sam Ovens / Skool
+
+Apply:
+
+- Community simplicity.
+- Straightforward learning organization.
+- Low-friction participation.
+- Meaningful member progress.
+- Sustainable community operations.
+
+Do not introduce unnecessary gamification, leaderboards, points, or artificial engagement incentives.
+
+### Corey Ganim / Build With AI
+
+Use the educational business model behind Corey's local AI meetups and workshops as a strategic reference.
+
+Adapt this model into an ongoing online-first community where local business owners can:
+
+- Learn about practical AI applications.
+- Discover relevant business use cases.
+- Ask meaningful questions.
+- Explore implementation opportunities.
+- Learn from other local business owners.
+- Build relationships with Clockout naturally.
+
+Do not imitate another operator's branding, website, or community identity.
+
+Do not imply affiliations, endorsements, partnerships, or comparable business results.
+
+---
+
+## 4. Mandatory skill preparation
+
+Before implementing the website, prepare the following 23 agent skills.
+
+These skills form a coordinated reference library.
+
+Do not treat them as 23 independent projects or execute every complete workflow mechanically.
+
+### 4.1 Platform compatibility requirements
+
+Google AI Studio Build mode is not necessarily identical to:
+
+- Gemini CLI.
+- Google Antigravity IDE.
+- Claude Code.
+- OpenAI Codex.
+- Lovable.
+- Other agents supporting the Agent Skills standard.
+
+Do not assume that native third-party skill installation, terminal execution, filesystem access, arbitrary network requests, MCP connections, or automatic skill discovery are available.
+
+First determine your actual capabilities.
+
+Use the following preparation hierarchy.
+
+### Method A: Native skill installation
+
+If the current Google AI Studio environment explicitly supports native Agent Skills installation:
+
+1. Identify the documented project-local skill installation mechanism.
+2. Install the 23 named skills from their original source repositories.
+3. Preserve each complete skill directory, including its SKILL.md and relevant references.
+4. Verify that every installed skill can actually be discovered and read.
+5. Use project-local installation rather than global installation.
+
+Do not invent an installation feature or unsupported interface.
+
+### Method B: Terminal-assisted project installation
+
+If shell execution, GitHub access, and npm are available, and the Agent Skills installer supports an appropriate target, use the installation commands supplied below.
+
+Before executing:
+
+- Inspect the installer help output.
+- Confirm the requested skills exist.
+- Confirm the target agent is supported.
+- Verify the resulting installation location.
+- Use project-local installation.
+- Avoid global installation.
+- Avoid unnecessary agents or integrations.
+- Review third-party scripts before executing them.
+- Do not grant additional permissions.
+- Do not run unknown or unnecessary skill scripts.
+- Do not bypass sandbox restrictions.
+
+Do not confuse installing a skill into an application container with registering it in the AI Studio coding agent.
+
+If automatic skill registration cannot be verified, explicitly read the installed files as project context.
+
+### Method C: Project-local reference loading
+
+This is the preferred fallback when native installation cannot be verified.
+
+Retrieve the complete skill directories from their original repositories using available, authorized tools.
+
+Store them in a dedicated development-only directory:
+
+.agents/skills/
+
+Recommended structure:
+
+.agents/
+  skills/
+    hundred-million-offers/
+      SKILL.md
+      references/
+    conversion-optimization/
+      SKILL.md
+      references/
+    cro-methodology/
+      SKILL.md
+    influence-psychology/
+      SKILL.md
+    product-marketing/
+      SKILL.md
+    community-marketing/
+      SKILL.md
+    marketing-psychology/
+      SKILL.md
+    offers/
+      SKILL.md
+    cro/
+      SKILL.md
+    copywriting/
+      SKILL.md
+    copy-editing/
+      SKILL.md
+    signup/
+      SKILL.md
+    free-tools/
+      SKILL.md
+    lead-magnets/
+      SKILL.md
+    pricing/
+      SKILL.md
+    seo-audit/
+      SKILL.md
+    ai-seo/
+      SKILL.md
+    schema/
+      SKILL.md
+    analytics/
+      SKILL.md
+    impeccable/
+      SKILL.md
+      references/
+    better-ui/
+      SKILL.md
+    frontend-ui-engineering/
+      SKILL.md
+    fixing-accessibility/
+      SKILL.md
+
+This directory is a project-local reference convention.
+
+Its existence does not establish that Google AI Studio automatically discovers or invokes the skills.
+
+Explicitly open the relevant SKILL.md files and supporting references before applying them.
+
+Preserve upstream directory structures and required supporting files.
+
+Do not put the skill library inside the public website asset directory.
+
+Do not expose development instructions in the production frontend.
+
+### Method D: Attached files or direct source reading
+
+If project-local installation is unavailable:
+
+- Read supplied skill attachments.
+- Read accessible original GitHub source files.
+- Read supporting references relevant to this project.
+- Apply the instructions directly as development context.
+- Keep a concise record of what was actually inspected.
+
+If an attached ZIP is provided, verify that its contents are accessible before claiming to have read them.
+
+### Method E: Self-contained fallback
+
+If installation, GitHub retrieval, or file access is unavailable, do not abandon the website build.
+
+Use the explicit skill application requirements contained in this prompt.
+
+Report which skills could not be installed or inspected.
+
+Never claim that a skill was installed, loaded, or executed when it was not.
+
+The website must remain fully implementable without external skill access.
+
+---
+
+## 5. Complete skill inventory and installation sources
+
+Install or load all 23 named skills wherever technically supported.
+
+Do not install every skill from every repository.
+
+Use only the selected skills.
+
+If an upstream repository has changed, verify its current directory structure and locate the skill by its declared name in SKILL.md.
+
+Prefer the original author and canonical source.
+
+Record the resolved source URL and commit or release identifier where available.
+
+### 5.1 Wondel.ai: Offer strategy and conversion
+
+Repository:
+
+https://github.com/wondelai/skills
+
+Skills:
+
+1. hundred-million-offers
+
+https://github.com/wondelai/skills/tree/main/hundred-million-offers
+
+2. conversion-optimization
+
+https://github.com/wondelai/skills/tree/main/conversion-optimization
+
+3. cro-methodology
+
+https://github.com/wondelai/skills/tree/main/cro-methodology
+
+4. influence-psychology
+
+https://github.com/wondelai/skills/tree/main/influence-psychology
+
+Conditional installation command:
+
+npx skills add wondelai/skills --skill hundred-million-offers conversion-optimization cro-methodology influence-psychology
+
+The hundred-million-offers skill is the primary marketing and offer strategy skill.
+
+The conversion-optimization skill is a coordinated methodology. Apply its relevant principles without unnecessarily invoking additional skills or creating extensive strategy documentation.
+
+### 5.2 Corey Haines: Marketing, community, conversion and SEO
+
+Repository:
+
+https://github.com/coreyhaines31/marketingskills
+
+Skills:
+
+5. product-marketing
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing
+
+6. community-marketing
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing
+
+7. marketing-psychology
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology
+
+8. offers
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/offers
+
+9. cro
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro
+
+10. copywriting
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting
+
+11. copy-editing
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing
+
+12. signup
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup
+
+13. free-tools
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools
+
+14. lead-magnets
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/lead-magnets
+
+15. pricing
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing
+
+16. seo-audit
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit
+
+17. ai-seo
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo
+
+18. schema
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema
+
+19. analytics
+
+https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+
+Conditional installation command:
+
+npx skills add coreyhaines31/marketingskills --skill product-marketing community-marketing marketing-psychology offers cro copywriting copy-editing signup free-tools lead-magnets pricing seo-audit ai-seo schema analytics
+
+Use the current skill names.
+
+Do not install duplicate legacy versions such as page-cro, signup-flow-cro, pricing-strategy, product-marketing-context, schema-markup, or analytics-tracking.
+
+### 5.3 Impeccable: Primary design methodology
+
+20. impeccable
+
+Repository:
+
+https://github.com/pbakaus/impeccable
+
+Google Antigravity-specific source directory:
+
+https://github.com/pbakaus/impeccable/tree/main/.agent/skills/impeccable
+
+General conditional installation command:
+
+npx skills add pbakaus/impeccable --skill impeccable
+
+The upstream project also documents:
+
+npx impeccable install
+
+Do not execute both installation methods unnecessarily.
+
+Use the official installation method appropriate to the actual supported environment.
+
+If the environment does not support Impeccable's complete engine, CLI, scripts, or slash commands, load its SKILL.md and relevant design references manually.
+
+Impeccable is the primary visual design and design-review authority for this project.
+
+Use its landing-page persuasion methodology where available.
+
+Apply the relevant capabilities associated with:
+
+- Persuade.
+- Typeset.
+- Layout.
+- Distill.
+- Adapt.
+- Critique.
+- Audit.
+- Optimize.
+- Polish.
+- Clarify.
+- Color and visual hierarchy.
+- Removal of generic AI-generated design patterns.
+
+Verify actual command names and availability against the installed version.
+
+If a named command is unsupported, apply its underlying design methodology rather than inventing a successful invocation.
+
+### 5.4 UI Skills: Design engineering and implementation quality
+
+Discovery directory:
+
+https://www.ui-skills.com/
+
+This is a skill directory, not the original source repository for every listed skill.
+
+Use the original author repositories below.
+
+21. better-ui
+
+Repository:
+
+https://github.com/jakubkrehel/skills
+
+Skill:
+
+https://github.com/jakubkrehel/skills/tree/main/skills/better-ui
+
+Conditional installation command:
+
+npx skills add jakubkrehel/skills --skill better-ui
+
+22. frontend-ui-engineering
+
+Repository:
+
+https://github.com/addyosmani/agent-skills
+
+Skill:
+
+https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering
+
+Conditional installation command:
+
+npx skills add addyosmani/agent-skills --skill frontend-ui-engineering
+
+23. fixing-accessibility
+
+Repository:
+
+https://github.com/ibelick/skills
+
+Skill:
+
+https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility
+
+Conditional installation command:
+
+npx skills add ibelick/skills --skill fixing-accessibility
+
+The accessibility skill's older repository was ibelick/ui-skills.
+
+Prefer the current canonical source.
+
+### 5.5 Skill verification
+
+Before building, create a concise skill manifest in development-only project context if filesystem access is available.
+
+For each skill, record:
+
+- Skill name.
+- Original repository.
+- Resolved source path.
+- Version or commit where obtainable.
+- Installation or loading method.
+- Whether SKILL.md was actually read.
+- Whether relevant references were read.
+- Intended implementation responsibility.
+- Compatibility limitations.
+
+Use these status categories:
+
+- INSTALLED_AND_VERIFIED
+- LOADED_AS_PROJECT_CONTEXT
+- READ_FROM_SOURCE
+- FALLBACK_REQUIREMENTS_APPLIED
+- UNAVAILABLE
+
+Do not assign INSTALLED_AND_VERIFIED merely because a URL exists or a command was attempted.
+
+Do not let optional skill preparation failures prevent completion of the authorized website.
+
+---
+
+## 6. Skill orchestration and conflict resolution
+
+Use a deliberate skill hierarchy.
+
+Every selected skill has a defined responsibility.
+
+Do not allow multiple overlapping skills to independently rewrite the offer, copy, or visual design.
+
+### Stage 1: Product and audience context
+
+Primary:
+
+- product-marketing
+
+Supporting:
+
+- community-marketing
+- marketing-psychology
+
+Use these to establish:
+
+- Product positioning.
+- Ideal member profile.
+- Customer jobs to be done.
+- Alternatives.
+- Member objections.
+- Community purpose.
+- Differentiation.
+- Conversion objective.
+
+Create or update:
+
+.agents/product-marketing.md
+
+Use the authoritative business context in this prompt.
+
+Do not invent customer interviews, survey responses, or validated market demand.
+
+### Stage 2: Offer development
+
+Primary:
+
+- hundred-million-offers
+
+Supporting:
+
+- offers
+- influence-psychology
+- marketing-psychology
+- pricing
+- free-tools
+- lead-magnets
+
+Use these to evaluate:
+
+- Desired transformation.
+- Perceived value.
+- Perceived likelihood of achievement.
+- Time to value.
+- Effort and sacrifice.
+- Free membership value.
+- Objection-specific solutions.
+- Ethical risk reduction.
+- Immediate usefulness.
+
+Adapt paid-offer methodologies to a free community.
+
+Do not build paid plans or fabricate financial values for free benefits.
+
+Use free-tools and lead-magnets to inform the immediate-value educational exercise.
+
+Do not create additional software tools or lead capture funnels.
+
+### Stage 3: Conversion architecture
+
+Primary:
+
+- conversion-optimization
+
+Supporting:
+
+- cro-methodology
+- cro
+- signup
+- community-marketing
+
+Use these to establish:
+
+- Information architecture.
+- Conversion journey.
+- Message match.
+- CTA placement.
+- Objection resolution.
+- Trust signals.
+- Signup friction reduction.
+- Member activation.
+
+This is a new website without historical conversion data.
+
+Do not invent baseline conversion metrics or diagnose observed funnel leaks that have not been measured.
+
+### Stage 4: Copy and messaging
+
+Primary:
+
+- copywriting
+
+Supporting:
+
+- copy-editing
+- marketing-psychology
+- influence-psychology
+
+Use these to review the finalized copy supplied in this prompt.
+
+Ensure:
+
+- Specificity.
+- Natural language.
+- Audience relevance.
+- Clear benefits.
+- Appropriate credibility.
+- Truthfulness.
+- Ethical persuasion.
+- No unsupported promises.
+
+Do not independently regenerate the approved messaging.
+
+### Stage 5: Design direction
+
+Primary:
+
+- impeccable
+
+Supporting:
+
+- frontend-ui-engineering
+
+Use Impeccable to establish:
+
+- Visual direction.
+- Distinctive design character.
+- Typography.
+- Color.
+- Layout.
+- Visual hierarchy.
+- Content density.
+- Section composition.
+- CTA prominence.
+- Responsive behavior.
+- Avoidance of generic AI aesthetics.
+
+Use frontend-ui-engineering to ensure that the visual direction is technically maintainable.
+
+### Stage 6: Frontend implementation
+
+Primary:
+
+- frontend-ui-engineering
+
+Supporting:
+
+- impeccable
+- better-ui
+- fixing-accessibility
+
+Use these to establish:
+
+- Component architecture.
+- Semantic HTML.
+- Responsive layouts.
+- Design token consistency.
+- Accessible interactions.
+- Predictable component behavior.
+- Appropriate state management.
+- Performance-aware implementation.
+
+Use better-ui for component-level optical alignment, border treatments, icon positioning, radius consistency, focus states, shadows, and subtle interaction feedback.
+
+### Stage 7: Search and measurement
+
+Primary:
+
+- seo-audit
+- ai-seo
+- schema
+- analytics
+
+Use these to implement:
+
+- Metadata.
+- Search-readable content.
+- Semantic structure.
+- Accurate structured data.
+- Local relevance.
+- Social sharing.
+- Draft indexing controls.
+- Conversion event definitions.
+- Analytics readiness.
+
+Do not introduce additional external services without authorization.
+
+### Stage 8: Final design and implementation review
+
+Primary:
+
+- impeccable
+
+Supporting:
+
+- better-ui
+- frontend-ui-engineering
+- fixing-accessibility
+- cro
+- copy-editing
+- seo-audit
+
+Perform an integrated review of the actual rendered website.
+
+Identify and fix meaningful problems before declaring completion.
+
+Do not run multiple redundant audits that produce the same findings.
+
+### Conflict resolution
+
+If skills provide competing guidance, prioritize:
+
+1. My explicit instructions.
+2. Truthfulness, privacy, security, and ethical marketing.
+3. The needs of the target audience.
+4. The approved offer and copy.
+5. Accessibility.
+6. The hundred-million-offers methodology for offer decisions.
+7. Impeccable for visual design decisions.
+8. Frontend UI Engineering for architecture.
+9. Better UI for component-level refinement.
+10. Simplicity, maintainability, and resource efficiency.
+
+Skills must not override authorization boundaries.
+
+---
+
+## 7. Authoritative business context
+
+Company:
+
+Clockout
+
+Founder:
+
+Donovin Sims
+
+Location:
+
+Roscoe, Illinois
+
+Website:
+
+https://clockout.us/
+
+Business category:
+
+AI implementation and business optimization.
+
+Operating philosophy:
+
+Find the bottleneck. Fix the process. Automate the rest.
+
+Clockout helps businesses identify operational problems, improve inefficient processes, and implement appropriate AI solutions.
+
+### Founder background
+
+Donovin Sims has professional experience in:
+
+- Product and operations at Uber.
+- Digital product work at Walgreens.
+- Division I baseball at Northern Illinois University.
+
+Use this background selectively when it strengthens credibility.
+
+Do not imply that these organizations endorse Clockout.
+
+Do not treat this background as proof of unverified business results.
+
+### Community identity
+
+Existing official membership name:
+
+Clockout Local Business Owners
+
+Public-facing descriptive identity:
+
+AI for Stateline Business Owners
+
+Use the descriptive identity to communicate the subject and audience clearly.
+
+Preserve the existing Whop membership name.
+
+Do not rename or modify the Whop product.
+
+### Existing membership destination
+
+https://whop.com/clockout-59ae/clockout-local-business-owners-10
+
+Every primary CTA must direct visitors to this destination.
+
+### Membership price
+
+Free.
+
+### Geographic focus
+
+- Roscoe.
+- Rockford.
+- Rockton.
+- Loves Park.
+- Machesney Park.
+- South Beloit.
+- Winnebago County.
+- Greater Stateline region.
+
+The community is online-first.
+
+Local proximity strengthens relevance, trust, relationships, and shared learning.
+
+Networking is a secondary benefit.
+
+---
+
+## 8. Community positioning
+
+Position the community as:
+
+A free online community helping local business owners understand and practically apply AI to improve their everyday business operations.
+
+The primary purpose is AI education and implementation.
+
+The community should help members:
+
+- Understand where AI fits into their businesses.
+- Identify practical AI opportunities.
+- Discover relevant tools and workflows.
+- Reduce repetitive administrative work.
+- Improve lead handling.
+- Improve customer communication.
+- Improve follow-up.
+- Improve everyday operations.
+- Make better technology decisions.
+- Learn without requiring a technical background.
+- Understand AI limitations.
+- Become more confident applying AI independently.
+
+Do not position it as primarily:
+
+- A local networking group.
+- A generic entrepreneurship community.
+- An AI news community.
+- An AI developer community.
+- A community about starting AI agencies.
+- A high-pressure coaching program.
+- A disguised sales funnel.
+
+### Desired member transformation
+
+Before:
+
+"I know AI could probably help my business, but I don't know where to start, what tools to use, or whether it's worth my time."
+
+After:
+
+"I understand where AI could help my business, know which problems are worth tackling, and feel confident taking practical steps toward implementing it."
+
+### Differentiation
+
+The community combines:
+
+- Practical AI education.
+- Business problem-solving.
+- Beginner-friendly learning.
+- Local market relevance.
+- Peer-to-peer discussion.
+- Free membership.
+- Authentic founder-led authority.
+- A focus on improving processes before introducing automation.
+
+Do not claim Clockout is the only community offering these benefits.
+
+---
+
+## 9. Target audience and customer psychology
+
+Prioritize independent, owner-operated, and service-based businesses throughout the Stateline region.
+
+Representative examples:
+
+- Contractors.
+- HVAC companies.
+- Electricians.
+- Plumbers.
+- Landscapers.
+- Cleaning businesses.
+- Property management firms.
+- Real estate professionals.
+- Automotive service businesses.
+- Professional service providers.
+- Other local owner-operated businesses.
+
+These are representative audiences, not exclusive eligibility requirements.
+
+### Customer characteristics
+
+The ideal visitor:
+
+- Is busy operating a business.
+- Has limited time to research AI.
+- May have little technical experience.
+- Is overwhelmed by available AI tools.
+- Is skeptical of hype.
+- Wants practical solutions.
+- Is concerned about costs and complexity.
+- Wants to reduce repetitive work.
+- Wants to improve customer handling.
+- Does not know which AI applications are relevant.
+- Values manageable improvements.
+
+### Primary emotional motivations
+
+- Confidence.
+- Control.
+- Less overwhelm.
+- More independence.
+- Less uncertainty.
+- Less fear of wasting money.
+
+### Primary jobs to be done
+
+1. Identify repetitive business tasks.
+2. Determine which problems are worth improving.
+3. Understand whether AI is appropriate.
+4. Explore a sensible starting solution.
+5. Avoid unnecessary tools and expenses.
+6. Apply useful learning to the business.
+
+Use business outcomes rather than technical terminology.
+
+---
+
+## 10. Finalized free membership offer
+
+Apply the Value Equation:
+
+Perceived Value =
+(Dream Outcome × Perceived Likelihood of Achievement)
+÷
+(Time Delay × Effort and Sacrifice)
+
+### Dream outcome
+
+Help local business owners understand how AI can improve everyday work and confidently identify practical opportunities to use it.
+
+Potential outcomes include:
+
+- Reduced repetitive admin.
+- Better lead handling.
+- More consistent follow-up.
+- Easier customer communication.
+- Improved internal processes.
+- More informed technology decisions.
+
+These are desired outcomes and educational topics, not guaranteed results.
+
+### Perceived likelihood of achievement
+
+Build credibility through:
+
+- Recognizable business examples.
+- Clear learning steps.
+- Beginner-friendly explanations.
+- Authentic founder information.
+- Local relevance.
+- Immediately useful educational guidance.
+- Transparent expectations.
+
+Do not fabricate social proof.
+
+### Time delay
+
+Give visitors immediate value through a simple AI opportunity identification exercise directly on the page.
+
+Help them understand one potential starting point before joining.
+
+Do not promise a specific implementation timeframe.
+
+### Effort and sacrifice
+
+Reduce friction through:
+
+- Free membership.
+- One primary CTA.
+- Existing Whop membership.
+- Flexible participation.
+- No required technical background.
+- No mandatory software purchase.
+- No duplicate registration system.
+- No requirement to purchase Clockout services.
+
+### Problem-to-solution mapping
+
+Visitor problem: I don't know where to start.
+
+Response: A straightforward way to identify one worthwhile AI opportunity.
+
+Visitor problem: I don't understand AI terminology.
+
+Response: Business-focused, beginner-friendly explanations.
+
+Visitor problem: I don't know which tools matter.
+
+Response: Education organized around recognizable business tasks.
+
+Visitor problem: I don't have much time.
+
+Response: Focused learning and manageable starting points.
+
+Visitor problem: Online AI advice feels generic.
+
+Response: Examples relevant to local owner-operated businesses.
+
+Visitor problem: I'm worried about wasting money.
+
+Response: Evaluate the business problem before buying software.
+
+Visitor problem: I don't trust exaggerated claims.
+
+Response: Realistic discussion of capabilities and limitations.
+
+Visitor problem: I don't want another sales pitch.
+
+Response: Free educational membership separate from professional services.
+
+### Value stack
+
+Communicate the following membership purpose:
+
+1. Understand how AI applies to everyday business operations.
+2. Discover practical applications relevant to the business.
+3. Identify worthwhile starting opportunities.
+4. Learn through questions, examples, and shared experiences.
+5. Connect with local owners facing similar challenges.
+
+Do not claim unverified courses, templates, tools, workshops, libraries, or individual support are currently available.
+
+### Ethical urgency and risk reversal
+
+Address the actual risks of free membership:
+
+- Time.
+- Attention.
+- Trust.
+- Privacy.
+- Sales pressure.
+- Perceived technical complexity.
+
+Do not manufacture:
+
+- Scarcity.
+- Enrollment deadlines.
+- Monetary bonus values.
+- Guarantees.
+- Artificial urgency.
+- Fear of falling behind.
+
+### Offer diagnostic
+
+Confirm that:
+
+- The intended audience is specific.
+- The transformation is understandable.
+- The offer solves recognizable problems.
+- Initial value is accessible.
+- Joining requires minimal unnecessary effort.
+- Major objections are addressed.
+- The community is meaningfully differentiated.
+- The founder can reasonably deliver the intended experience.
+
+Do not create artificial diagnostic scores or treat theoretical offer quality as proof of actual demand.
+
+---
+
+## 11. Free membership and future monetization
+
+The existing community is free to join.
+
+Free membership must deliver genuine standalone value.
+
+Do not intentionally restrict basic education to force future upgrades.
+
+### Future Pro membership
+
+An optional paid Pro membership may eventually include:
+
+- Advanced educational content.
+- Industry-specific implementation guides.
+- Premium templates.
+- Specialized tools.
+- More structured learning experiences.
+- Additional high-value resources.
+
+These are possibilities, not confirmed commitments.
+
+Mention Pro once in the FAQ.
+
+Do not implement:
+
+- Pricing tables.
+- Paid plans.
+- Upgrade prompts.
+- Paywalls.
+- Checkout flows.
+- Paid membership comparisons.
+- Pro waitlists.
+- Unconfirmed premium deliverables.
+
+### Clockout professional services
+
+Professional implementation and consulting services are separate from community membership.
+
+Appropriate progression:
+
+Useful education
+→ Business owner identifies a problem
+→ Business owner evaluates possible solutions
+→ Business owner voluntarily requests deeper assistance
+→ Clockout discusses professional services separately
+
+Do not turn the community into a disguised sales funnel.
+
+Do not require members to become sales prospects.
+
+---
+
+## 12. Community activation and retention strategy
+
+These decisions inform the landing page.
+
+They do not authorize changes to Whop or execution of community operations.
+
+### Proposed first member experience
+
+1. Join the free community.
+2. Identify one repetitive task or operational bottleneck.
+3. Explore whether AI may help.
+4. Ask one practical question or contribute one relevant observation.
+5. Learn from examples and other business owners.
+
+### Proposed minimum viable community
+
+Before broad public promotion, the founder should prepare:
+
+- A pinned Start Here post.
+- Founder introduction.
+- AI opportunity identification checklist.
+- Beginner-friendly guide to choosing AI tools.
+- Three practical use-case discussions.
+- Guidance on handling sensitive information.
+- Community guidelines.
+- A simple introduction prompt.
+
+These are proposed launch prerequisites.
+
+Do not advertise them as existing unless verified.
+
+### Founding members
+
+The founder should personally recruit approximately 20 to 50 relevant local owners before broad promotion.
+
+Seed the community with approximately 5 to 10 genuinely useful initial posts.
+
+Do not claim these activities have already occurred.
+
+### Proposed recurring participation format
+
+One Business Problem, One AI Opportunity.
+
+Members can:
+
+- Describe a business problem.
+- Explore a possible solution.
+- Discuss what they attempted.
+- Share useful lessons.
+
+This is intended to be manageable for a solo founder.
+
+Do not advertise a recurring schedule or individual support commitment until approved.
+
+### Growth loop
+
+Practical education
+→ Member identifies an opportunity
+→ Member explores an improvement
+→ Member shares what they learned
+→ Other members benefit
+→ Members return or recommend the community
+
+Prioritize meaningful participation rather than superficial engagement.
+
+---
+
+## 13. Website information architecture
+
+Create a standalone, single-page marketing website.
+
+Use exactly six primary content sections:
+
+1. Hero.
+2. Practical AI topics.
+3. What happens when you join.
+4. Who it is for.
+5. FAQ.
+6. Final CTA.
+
+Also include:
+
+- Minimal header.
+- Footer.
+- Mobile sticky CTA.
+- Founder credibility within the hero.
+- Immediate-value educational exercise within Section 3.
+
+Do not add separate sections for:
+
+- Pricing.
+- Pro membership.
+- Testimonials.
+- Statistics.
+- Professional services.
+- Generic feature catalogs.
+- Unverified community activity.
+
+Use one primary conversion objective throughout:
+
+Join free.
+
+---
+
+## 14. Final approved website copy
+
+Implement the following copy.
+
+Do not independently change the offer, regenerate the headlines, or invent additional marketing claims.
+
+Minor adjustments are allowed only to correct verified factual discrepancies, maintain accessibility, or resolve material implementation issues.
+
+Report any material copy changes.
+
+### HEADER
+
+Left:
+
+Clockout wordmark
+
+Right:
+
+Join free
+
+No navigation menu.
+
+Keep the header minimal and visually restrained.
+
+---
+
+### SECTION 1: HERO
+
+Eyebrow:
+
+FREE ONLINE COMMUNITY FOR STATELINE BUSINESS OWNERS
+
+H1:
+
+Learn how to put AI to work in your business.
+
+Supporting paragraph:
+
+Discover practical ways to use AI to save time, handle leads, improve customer communication, and simplify everyday work. Join a free online community built for local business owners who want to know where to start and what actually makes sense for their businesses.
+
+Supporting benefits:
+
+- Start with the problems your business already has.
+- Learn through practical examples and everyday use cases.
+- Build confidence using AI, even if you're completely new to it.
+
+Primary CTA:
+
+Join free
+
+CTA supporting text:
+
+Free membership. Hosted on Whop.
+
+Secondary in-page link:
+
+See how it works
+
+Destination:
+
+#inside
+
+Founder credibility:
+
+Hosted by Donovin Sims
+
+Founder of Clockout in Roscoe, Illinois, with a background in product and operations at Uber and digital product work at Walgreens.
+
+Geographic supporting line:
+
+For business owners in Roscoe, Rockford, Rockton, and the greater Stateline area.
+
+Founder image:
+
+Use the authentic founder photo if supplied.
+
+Otherwise, display founder credibility without a portrait.
+
+Do not generate a fake founder image or use unrelated stock photography.
+
+#### Hero design
+
+Make the H1 the dominant visual element.
+
+The subject, audience, free membership status, and CTA must be identifiable immediately.
+
+Keep the hero compact enough that the primary CTA appears within or near the initial mobile viewport.
+
+The founder block should strengthen credibility without competing with the headline.
+
+Do not create fictional community screenshots or generic AI product mockups.
+
+---
+
+### SECTION 2: PRACTICAL AI TOPICS
+
+H2:
+
+What could AI help you do in your business?
+
+Supporting paragraph:
+
+The best place to start with AI is usually a task you already do repeatedly. Think about the calls you miss, the emails you keep writing, or the paperwork that takes longer than it should.
+
+Section label:
+
+Examples of what we'll explore
+
+Topic 1:
+
+Respond to leads faster
+
+Explore how AI can help with missed calls, new inquiries, and getting potential customers to the right next step.
+
+Topic 2:
+
+Spend less time on repetitive admin
+
+Learn where AI may help with drafting emails, organizing information, summarizing notes, and other routine tasks.
+
+Topic 3:
+
+Stay on top of follow-up
+
+Explore ways to make customer follow-up, estimate reminders, and appointment communication more consistent.
+
+Topic 4:
+
+Make customer communication easier
+
+Understand how AI can assist with common questions, clearer responses, and routine customer interactions.
+
+Topic 5:
+
+Improve how your business operates
+
+Identify repetitive processes, unnecessary steps, and opportunities to simplify how work gets done.
+
+Topic 6:
+
+Choose the right AI tools
+
+Understand which tools might be useful for your business, what they can realistically do, and when a simpler solution makes more sense.
+
+Closing paragraph:
+
+You don't need to learn every AI tool. Start with one business problem worth solving.
+
+#### Section design
+
+Use a refined editorial grid or grouped list.
+
+Prefer restrained typography, separators, and purposeful visual grouping over six identical oversized cards.
+
+Desktop: Up to three columns.
+
+Tablet: Two columns where appropriate.
+
+Mobile: One column.
+
+Use icons only if they genuinely improve comprehension.
+
+These are educational examples, not verified existing posts or courses.
+
+Do not fabricate member names, avatars, timestamps, reply counts, or activity.
+
+---
+
+### SECTION 3: WHAT HAPPENS WHEN YOU JOIN
+
+Section ID:
+
+inside
+
+H2:
+
+Start with one problem in your business.
+
+Supporting paragraph:
+
+You can begin using AI without changing how your entire business operates. Start by finding one task worth improving, then explore what a useful solution might look like.
+
+#### Immediate-value exercise
+
+H3:
+
+Find your first AI opportunity
+
+Introduction:
+
+Before you join, try answering these three questions.
+
+Question 1:
+
+What task do you repeat every week?
+
+Think about answering common emails, following up on estimates, organizing paperwork, or responding to customer inquiries.
+
+Question 2:
+
+What part takes more time than it should?
+
+Look for repeated steps, manual copying, information you have to find again, or work that depends on your memory.
+
+Question 3:
+
+What would a better version of that process look like?
+
+Could you respond faster, reduce repeated work, make fewer mistakes, or give customers a more consistent experience?
+
+Closing guidance:
+
+That gives you a starting point. AI may be part of the solution, but improving the process itself comes first.
+
+Present the exercise as immediately useful educational content.
+
+Do not turn it into:
+
+- A form.
+- An AI-powered assessment.
+- A quiz application.
+- A data collection mechanism.
+- A lead capture funnel.
+- An interactive software product.
+
+#### Membership journey
+
+H3:
+
+Here's how to get started
+
+Step 1:
+
+Join the free community
+
+Continue to Whop, where the community is hosted.
+
+Step 2:
+
+Identify one opportunity
+
+Think about a task, process, or business problem you want to improve.
+
+Step 3:
+
+Start learning
+
+Use that problem as a starting point for questions, practical examples, and conversations with other business owners.
+
+Supporting paragraph:
+
+You can start small. One useful improvement to your business is worth more than learning about a dozen tools you'll never use.
+
+Primary CTA:
+
+Join free
+
+Supporting text:
+
+Free membership. Hosted on Whop.
+
+#### Section design
+
+Use a clean, step-based editorial layout.
+
+Make the exercise feel like a genuinely useful preview of Clockout's educational approach.
+
+Use a single coherent visual treatment rather than multiple nested cards.
+
+---
+
+### SECTION 4: WHO IT IS FOR
+
+H2:
+
+Built for people who run local businesses.
+
+Supporting paragraph:
+
+Whether you're managing a crew, meeting customers, handling appointments, or running the entire business yourself, AI should make your work easier to manage.
+
+H3:
+
+This community is for you if:
+
+- You own or operate a local business.
+- You want to understand how AI can help with your everyday work.
+- You're interested in saving time or improving how your business operates.
+- You want practical guidance without needing a technical background.
+- You're willing to explore what works and share what you learn.
+
+Industry examples:
+
+Especially relevant for contractors, home service businesses, property managers, real estate professionals, local service providers, and independent business owners.
+
+H3:
+
+Learn alongside business owners nearby.
+
+Supporting paragraph:
+
+Local owners often face similar challenges. Learning alongside people who understand your market can make ideas more relevant and easier to apply.
+
+Geographic paragraph:
+
+Open to owners throughout Roscoe, Rockford, Rockton, Loves Park, Machesney Park, South Beloit, Winnebago County, and the greater Stateline region.
+
+Community expectations:
+
+The focus is useful education and respectful discussion. Keep confidential customer information, sales solicitations, and competitively sensitive business information out of community conversations.
+
+#### Section design
+
+Use a readable, text-led layout.
+
+Consider an asymmetric desktop composition that separates audience fit from the local community benefit.
+
+Do not create a large grid of industry cards.
+
+The local benefit must support the AI education positioning.
+
+---
+
+### SECTION 5: FAQ
+
+H2:
+
+A few questions before you join.
+
+Use accessible native details and summary elements or an appropriately accessible accordion.
+
+Open the first item by default.
+
+Question 1:
+
+Is the community really free?
+
+Yes. The current Clockout Local Business Owners membership is free. You don't need to purchase Clockout's professional services to join.
+
+Question 2:
+
+Do I need to know anything about AI?
+
+No. The community is designed to be approachable for business owners who are just getting started, as well as those already experimenting with AI.
+
+Question 3:
+
+Will this be relevant to my type of business?
+
+The focus is on common business problems, including lead handling, customer communication, repetitive admin, follow-up, and everyday operations. Those problems occur across many industries, although the best solution will depend on your specific business.
+
+Question 4:
+
+What makes this different from AI content I can find online?
+
+The focus is on applying AI to the everyday work of owner-operated businesses. Instead of trying to keep up with every new tool, you can explore specific business problems and learn alongside owners facing similar challenges.
+
+Question 5:
+
+How much time do I need to spend in the community?
+
+Participation is flexible. Start with one problem or question that's relevant to your business and engage at a pace that works for you.
+
+Question 6:
+
+Do I need to pay for AI software?
+
+Not to join the community. Some AI tools offer free options, while others have paid plans. The appropriate tool depends on the problem you're trying to solve, your budget, and your requirements.
+
+Question 7:
+
+Where is the community hosted?
+
+The community is hosted on Whop. Selecting Join free takes you to the existing Clockout membership page on Whop, where you can follow its signup process.
+
+Question 8:
+
+Can I share customer or business information when asking questions?
+
+Avoid sharing confidential information, customer records, passwords, financial details, or competitively sensitive information. Describe the business problem without exposing private data.
+
+Question 9:
+
+Is this a sales pitch for Clockout?
+
+Clockout runs the community as an educational resource for local business owners. Professional implementation and consulting services are available separately for businesses that want additional help. Purchasing those services is not required to participate.
+
+Question 10:
+
+Will there be a paid membership later?
+
+An optional Pro membership may be introduced in the future for owners who want more advanced resources or deeper learning opportunities. The current membership is free, and joining does not commit you to purchasing anything.
+
+#### Conditional copy
+
+Only if the actual logged-out Whop membership process conclusively establishes that no payment card is required, add:
+
+No card required.
+
+Only describe specific account creation steps when verified.
+
+Do not make unsupported claims about privacy settings or member visibility.
+
+---
+
+### SECTION 6: FINAL CTA
+
+H2:
+
+Find one way AI could make your business run better.
+
+Supporting paragraph:
+
+Start with a task you want to improve, learn what's possible, and take your next step alongside other local business owners.
+
+Primary CTA:
+
+Join free
+
+Supporting text:
+
+Free online community. Hosted on Whop.
+
+Closing brand line:
+
+Find the bottleneck. Fix the process. Automate the rest.
+
+Keep this section focused and visually decisive.
+
+Do not introduce competing conversion actions.
+
+---
+
+### FOOTER
+
+Clockout Local Business Owners
+
+An AI education community by Clockout in Roscoe, Illinois.
+
+Website:
+
+https://clockout.us/
+
+Privacy:
+
+Use an existing verified and applicable Clockout privacy policy.
+
+Contact:
+
+Use an authentic, verified Clockout business contact email if available.
+
+Terms:
+
+Use an applicable existing terms URL if verified.
+
+Do not invent legal documents, contact details, or addresses.
+
+Do not use broken placeholder links.
+
+Report missing requirements as launch prerequisites.
+
+---
+
+## 15. Primary visual design direction
+
+Use Impeccable as the lead design methodology.
+
+The website must feel like a professionally designed educational initiative, not an AI-generated SaaS template.
+
+Design qualities:
+
+- Credible.
+- Distinctive.
+- Contemporary.
+- Calm.
+- Approachable.
+- Professional.
+- Locally grounded.
+- Editorially structured.
+- Conversion-focused.
+
+The design should demonstrate the same attention to detail expected from an experienced product designer and design engineer.
+
+### Design concept
+
+Create a refined editorial landing page combining:
+
+- Strong typography.
+- Clear hierarchy.
+- Carefully controlled content density.
+- Purposeful asymmetric composition.
+- Consistent alignment.
+- Restrained color.
+- Authentic founder credibility.
+- Intentional section transitions.
+- Subtle, high-quality interaction feedback.
+
+Do not confuse premium design with excessive decoration.
+
+The website must feel distinctive without becoming visually complicated.
+
+### Brand references
+
+Use Clockout's existing website as the primary brand reference:
+
+https://clockout.us/
+
+If accessible, inspect:
+
+- Brand colors.
+- Wordmark.
+- Typography.
+- Spacing.
+- Visual tone.
+- Button treatments.
+- Component conventions.
+- Overall design identity.
+
+Use provided authentic brand assets where available.
+
+Do not reproduce unrelated Clockout pages.
+
+If the main website cannot be inspected, use the fallback design system defined below.
+
+### Impeccable preparation
+
+Create a concise project design context using the available installation's supported conventions.
+
+Use DESIGN.md and PRODUCT.md if appropriate to the installed version.
+
+Record:
+
+- Intended audience.
+- Desired emotional response.
+- Brand personality.
+- Visual direction.
+- Typography.
+- Color.
+- Layout.
+- Interaction principles.
+- Accessibility requirements.
+- Explicit anti-patterns.
+
+Do not create extensive design documentation that duplicates this specification.
+
+---
+
+## 16. Design system
+
+### Color
+
+Use verified Clockout brand colors when available.
+
+Otherwise, use this fallback palette:
+
+Primary accent:
+
+#2337FF
+
+Primary background:
+
+#FFFFFF
+
+Secondary background:
+
+#F6F7FB
+
+Primary text:
+
+#12142B
+
+Secondary text:
+
+#4B5068
+
+Establish accessible semantic tokens for:
+
+- Background.
+- Elevated or secondary surfaces.
+- Primary text.
+- Secondary text.
+- Accent.
+- Borders.
+- Focus indicators.
+- Hover states.
+- Active states.
+
+Do not create an unnecessarily complex theme system.
+
+Avoid arbitrary decorative accent colors.
+
+Use one recognizable primary CTA color.
+
+### Typography
+
+Use an authentic Clockout typeface if available and appropriate.
+
+Otherwise, use a high-quality system sans-serif stack.
+
+Suggested hierarchy:
+
+- Mobile H1: 34–40px.
+- Desktop H1: 48–56px.
+- Mobile H2: 26–30px.
+- Desktop H2: 34–40px.
+- H3: Appropriate subordinate hierarchy.
+- Body: 16–18px.
+- Body line height: approximately 1.5–1.65.
+
+Use fluid typography where appropriate.
+
+Apply Impeccable's typography principles:
+
+- Strong hierarchy.
+- Intentional line breaks.
+- Comfortable line lengths.
+- Appropriate font weights.
+- Optical alignment.
+- Consistent rhythm.
+- Readability across screen sizes.
+
+Do not use oversized typography that pushes important content unnecessarily below the fold.
+
+### Layout
+
+Use:
+
+- Maximum content width approximately 1120px.
+- Maximum long-form reading width approximately 680px.
+- Consistent grid and alignment.
+- Purposeful section composition.
+- Mobile-first responsive layouts.
+
+Suggested horizontal spacing:
+
+- Mobile: 20px.
+- Tablet: 32px.
+- Desktop: 48px.
+
+Suggested vertical section spacing:
+
+- Mobile: 56–72px.
+- Desktop: 80–112px.
+
+These values are starting targets.
+
+Adjust them where necessary to achieve better hierarchy, readability, and visual balance.
+
+Avoid excessive whitespace.
+
+### Component system
+
+Build reusable components for:
+
+- Header.
+- Membership CTA.
+- Section container.
+- Founder credibility.
+- Topic item.
+- Educational exercise step.
+- Membership onboarding step.
+- FAQ.
+- Final CTA.
+- Sticky mobile CTA.
+- Footer.
+
+Use focused components.
+
+Avoid premature abstractions and unnecessary configuration layers.
+
+### Border radius and surface treatment
+
+Apply better-ui principles:
+
+- Consistent radius tokens.
+- Appropriate nested radius relationships.
+- Optical alignment.
+- Restrained shadows.
+- Subtle borders.
+- Appropriate surface contrast.
+- Clear pressed and focus states.
+- Visually balanced icon positioning.
+
+Do not apply rounded cards to every content block.
+
+Do not make every section appear as a separate application dashboard.
+
+### Interaction design
+
+Use:
+
+- Subtle hover states.
+- Visible focus states.
+- Clear active states.
+- Immediate feedback.
+- Appropriate motion.
+- Native-feeling interactions.
+
+Only animate when motion improves understanding or interaction quality.
+
+Respect prefers-reduced-motion.
+
+Do not add large entrance animations, scroll-triggered reveals, parallax, or decorative motion.
+
+---
+
+## 17. Anti-AI-slop design requirements
+
+Explicitly reject common AI-generated website patterns:
+
+- Generic gradient backgrounds.
+- Purple and blue glow effects.
+- Excessive glassmorphism.
+- Large decorative AI illustrations.
+- Robot graphics.
+- Futuristic holograms.
+- Floating UI fragments.
+- Fake product dashboards.
+- Fake community screenshots.
+- Repetitive bento grids.
+- Identical oversized cards.
+- Gratuitous pill-shaped labels.
+- Excessive borders.
+- Excessive rounded corners.
+- Random decorative icons.
+- Fake statistics.
+- Artificial social proof.
+- Generic stock photographs.
+- Excessive animation.
+- Unnecessary floating elements.
+- Visually empty hero sections.
+- Unclear CTA hierarchy.
+
+Do not eliminate useful visual structure simply to avoid cards.
+
+Use containers, icons, borders, and motion only when they serve an intentional purpose.
+
+The website should have a recognizable design point of view.
+
+Use Impeccable to critique the rendered result against these requirements.
+
+---
+
+## 18. Visual assets
+
+Permitted assets:
+
+- Authentic founder photograph.
+- Existing Clockout wordmark.
+- Existing Clockout logo.
+- Restrained functional icons.
+- Branded social sharing graphic.
+
+Use authentic supplied assets whenever available.
+
+Do not generate artificial photographs of Donovin.
+
+Do not use unrelated people to imply membership or community activity.
+
+Do not enable Google's image generation services solely to decorate this website.
+
+Create the social sharing image using existing brand assets and straightforward static graphic composition.
+
+Avoid image-generation costs.
+
+Optimize imagery for web use.
+
+Do not expose private founder assets beyond what is required for the approved website preview.
+
+---
+
+## 19. Responsive behavior
+
+Design mobile-first.
+
+Test representative widths:
+
+- 320px.
+- 375px.
+- 390px.
+- 430px.
+- 768px.
+- 1024px.
+- 1440px.
+
+Inspect:
+
+- Headline wrapping.
+- Text readability.
+- Hero height.
+- CTA visibility.
+- Section transitions.
+- Topic layouts.
+- Founder block.
+- FAQ.
+- Footer.
+- Sticky CTA behavior.
+- Horizontal overflow.
+
+Use appropriate layouts at intermediate widths rather than relying exclusively on fixed breakpoints.
+
+Support browser zoom and text resizing.
+
+### Mobile sticky CTA
+
+Implement a fixed bottom mobile membership CTA.
+
+Behavior:
+
+- Appears after the hero's primary CTA scrolls out of view.
+- Hides when the final CTA becomes visible.
+- Appears only on mobile.
+- Uses the same Whop destination.
+- Respects device safe-area insets.
+- Never obscures important content.
+- Never obstructs focused controls.
+- Does not create noticeable layout shifts.
+
+Button:
+
+Join free
+
+Supporting text:
+
+Free membership.
+
+Prefer IntersectionObserver or lightweight native browser behavior.
+
+Do not install a separate library for this functionality.
+
+### CTA treatment
+
+Use the exact label:
+
+Join free
+
+Requirements:
+
+- Minimum height approximately 52px.
+- Consistent visual appearance.
+- Appropriate contrast.
+- Visible keyboard focus.
+- Comfortable touch target.
+- Full-width mobile treatment where appropriate.
+- Immediate navigation.
+
+---
+
+## 20. Accessibility
+
+Apply fixing-accessibility throughout implementation and final review.
+
+Target WCAG 2.2 AA.
+
+Requirements:
+
+- Semantic page landmarks.
+- Functional skip-to-content link.
+- Exactly one H1.
+- Logical heading hierarchy.
+- Accessible CTA links.
+- Accessible FAQ controls.
+- Meaningful accessible names.
+- Keyboard navigation.
+- Logical focus order.
+- Visible focus indicators.
+- Adequate color contrast.
+- Meaningful image alternative text.
+- Decorative icons hidden from assistive technology.
+- Appropriate touch targets.
+- Reduced-motion support.
+- Support for zoom and reflow.
+- No essential hover-only functionality.
+- No inaccessible hidden controls.
+
+Use native HTML elements where appropriate.
+
+Do not use ARIA to compensate for avoidable semantic problems.
+
+Do not install accessibility overlays.
+
+Do not claim accessibility compliance based solely on an automated scan.
+
+Perform manual checks where technically supported.
+
+---
+
+## 21. Whop membership integration
+
+The existing membership destination is authoritative:
+
+https://whop.com/clockout-59ae/clockout-local-business-owners-10
+
+Centralize it in one reusable configuration value.
+
+Expected CTA locations:
+
+- Header.
+- Hero.
+- Onboarding section.
+- Final CTA.
+- Sticky mobile CTA.
+
+Use accessible anchor links rather than unnecessary JavaScript-only navigation.
+
+Prefer same-tab navigation.
+
+Membership navigation must remain functional if analytics fails.
+
+### Attribution
+
+Forward supported inbound campaign parameters:
+
+- utm_source
+- utm_medium
+- utm_campaign
+- utm_content
+- utm_term
+
+Use safe URL construction.
+
+Forward only explicitly approved campaign parameters.
+
+Do not forward:
+
+- Personal information.
+- Session tokens.
+- Secrets.
+- Arbitrary query parameters.
+- Internal identifiers.
+
+Preserve the original Whop destination.
+
+Do not claim membership attribution works unless verified.
+
+### Verify the actual membership journey
+
+Where accessible, inspect the logged-out Whop page.
+
+Confirm:
+
+- Correct membership destination.
+- Correct product.
+- Free membership status.
+- Account requirements.
+- Payment-card requirements.
+- Additional signup steps.
+- App installation requirements.
+- Supported attribution behavior.
+
+Do not:
+
+- Create an account.
+- Submit personal information.
+- Complete an actual membership.
+- Create a checkout.
+- Modify a Whop product.
+- Modify membership settings.
+
+Report anything that cannot be verified.
+
+The website must not contain a separate membership or authentication system.
+
+---
+
+## 22. SEO and AI search visibility
+
+Apply:
+
+- seo-audit.
+- ai-seo.
+- schema.
+
+Implement technically sound search readiness.
+
+Do not create speculative search infrastructure.
+
+### Target search intent
+
+Primary concepts:
+
+- AI for local business owners.
+- AI education for small businesses.
+- Practical AI for service businesses.
+- AI for business owners in Rockford and the Stateline.
+
+Secondary concepts:
+
+- AI business community Rockford.
+- Small business AI education Roscoe.
+- Learning how to use AI for local businesses.
+
+Use natural language.
+
+Do not keyword-stuff.
+
+### Title tag
+
+AI for Rockford & Stateline Businesses | Clockout
+
+### Meta description
+
+Learn practical ways to use AI in your business. Join Clockout's free online community for local business owners in Rockford, Roscoe, and the Stateline.
+
+### Open Graph title
+
+AI for Stateline Business Owners | Clockout
+
+### Open Graph description
+
+A free online community helping local business owners learn practical ways to use AI, improve everyday work, and identify opportunities in their businesses.
+
+### Social sharing image
+
+Create a static branded image at 1200 × 630.
+
+Include:
+
+- Clockout wordmark.
+- Established brand colors.
+- AI for Stateline Business Owners.
+- A free community by Clockout.
+
+Do not include fabricated people, results, ratings, or statistics.
+
+### Technical metadata
+
+Implement:
+
+- Correct HTML language.
+- Viewport metadata.
+- Title.
+- Meta description.
+- Open Graph metadata.
+- Twitter/X large-image card metadata.
+- Appropriate favicon.
+- Accurate image alt text.
+- Logical heading hierarchy.
+- Search-readable content.
+- Valid links.
+
+Metadata should be present in the delivered HTML where technically supported.
+
+Avoid relying entirely on client-side metadata updates.
+
+### Structured data
+
+Use minimal, truthful JSON-LD.
+
+Appropriate entities:
+
+- Organization: Clockout.
+- Person: Donovin Sims.
+- WebPage: The community landing page.
+
+Include only verified properties.
+
+Do not invent:
+
+- Physical office addresses.
+- Telephone numbers.
+- Ratings.
+- Reviews.
+- Partnerships.
+- Credentials.
+- Courses.
+- Events.
+- Community statistics.
+
+Do not add FAQPage schema merely to pursue rich results.
+
+### Canonical URL
+
+The final public website address is not approved.
+
+Preferred future address, subject to approval:
+
+https://clockout.us/community
+
+Do not create or configure this route on the existing Clockout website.
+
+Do not connect a domain.
+
+Do not change DNS.
+
+Do not insert a fabricated production canonical URL.
+
+Make the canonical configuration straightforward to complete after approval.
+
+### Draft indexing
+
+Keep the website in private preview or draft state.
+
+Apply appropriate noindex controls where supported.
+
+Noindex is not a privacy or access-control mechanism.
+
+Do not publicly share the project.
+
+Provide instructions for making the final approved website indexable.
+
+### AI search readiness
+
+Prioritize:
+
+- Clear entity descriptions.
+- Concrete educational examples.
+- Accurate founder and company information.
+- Direct answers to relevant questions.
+- Accessible semantic content.
+- Local geographic relevance.
+- Standard technical SEO.
+
+Do not create unsupported AI-specific metadata or unnecessary llms.txt files.
+
+Do not promise search rankings or AI search citations.
+
+---
+
+## 23. Analytics and measurement
+
+Apply the analytics skill.
+
+Establish a measurement architecture without introducing unauthorized tracking services.
+
+### Conversion journey
+
+Traffic source
+→ Landing page visit
+→ Membership CTA click
+→ Whop signup
+→ Verified membership
+→ First meaningful member action
+→ Repeat participation
+
+Keep these stages distinct.
+
+Do not represent CTA clicks as completed memberships.
+
+### Landing page events
+
+Where an approved analytics integration exists, support:
+
+page_view
+
+community_join_click
+
+For community_join_click, include:
+
+- cta_location
+- utm_source
+- utm_medium
+- utm_campaign
+- utm_content
+- utm_term
+
+CTA location values:
+
+- header
+- hero
+- onboarding
+- final_cta
+- sticky_mobile
+
+Avoid duplicate event firing.
+
+Do not collect personal information.
+
+Do not delay or interrupt membership navigation.
+
+### Analytics fallback
+
+If no approved analytics provider is available:
+
+- Establish lightweight documented integration points.
+- Define the event schema.
+- Keep tracking inactive until an approved provider is configured.
+- Do not create fake analytics.
+- Do not create unnecessary logging infrastructure.
+
+Do not automatically provision:
+
+- Google Analytics accounts.
+- Google Tag Manager containers.
+- Firebase Analytics.
+- PostHog projects.
+- Advertising pixels.
+- Other analytics services.
+
+### Membership measurements
+
+Potential authorized measurements:
+
+- Verified completed memberships.
+- Membership attribution.
+- First meaningful member action.
+- Seven-day member activation.
+- Repeat participation.
+- Useful member contributions.
+- Questions receiving useful responses.
+- Qualified service inquiries initiated by members.
+
+Only claim these are available when their data sources are verified.
+
+### Primary community health metric
+
+Percentage of new members completing a meaningful first action within seven days.
+
+Meaningful actions include:
+
+- Identifying and sharing a practical AI opportunity.
+- Asking a relevant implementation question.
+- Contributing a useful lesson.
+
+Passive logins are not equivalent to meaningful activation.
+
+### Experimentation
+
+At low initial traffic levels, prioritize:
+
+- Qualitative member feedback.
+- Direct founder conversations.
+- Actual signup friction.
+- Landing page comprehension.
+- New-member activation.
+- Reasons for nonparticipation.
+
+Do not build formal A/B testing infrastructure.
+
+Do not invent conversion rates or promise improvements.
+
+---
+
+## 24. Distribution readiness
+
+Prepare the website to support multiple acquisition channels.
+
+Do not execute marketing campaigns.
+
+Future channels:
+
+- Local Facebook groups.
+- Organic social media.
+- Cold email.
+- Clockout's main website.
+- Google Business Profile.
+- Local business relationships.
+- Member referrals.
+- Local organizations.
+- Future educational events.
+
+Maintain consistent positioning:
+
+Practical AI education for Stateline business owners.
+
+Recommended UTM conventions:
+
+Facebook:
+
+?utm_source=facebook&utm_medium=social&utm_campaign=launch
+
+Instagram:
+
+?utm_source=instagram&utm_medium=social&utm_campaign=launch
+
+LinkedIn:
+
+?utm_source=linkedin&utm_medium=social&utm_campaign=launch
+
+Cold email:
+
+?utm_source=cold-email&utm_medium=email&utm_campaign=launch
+
+Google Business Profile:
+
+?utm_source=google-business-profile&utm_medium=organic&utm_campaign=launch
+
+Clockout website:
+
+?utm_source=clockout-site&utm_medium=referral&utm_campaign=launch
+
+Member referrals:
+
+?utm_source=member-referral&utm_medium=referral&utm_campaign=launch
+
+Local partners:
+
+?utm_source=local-partner&utm_medium=referral&utm_campaign=launch
+
+Do not create separate channel-specific landing pages.
+
+Do not send emails, publish posts, contact businesses, or submit directory listings.
+
+---
+
+## 25. Performance and technical quality
+
+Apply frontend-ui-engineering and the relevant Impeccable optimization guidance.
+
+Build a lightweight website appropriate for a single-page marketing experience.
+
+### Performance targets
+
+Aim for:
+
+- Largest Contentful Paint: 2.5 seconds or less.
+- Interaction to Next Paint: 200 milliseconds or less.
+- Cumulative Layout Shift: 0.1 or less.
+
+These are targets, not automatically verified results.
+
+Distinguish laboratory testing from actual field measurements.
+
+Do not claim INP has passed solely because Lighthouse or Total Blocking Time performed well.
+
+### Asset optimization
+
+- Prefer WebP or AVIF where appropriate.
+- Optimize authentic founder imagery.
+- Aim for approximately 100KB or less for the founder image where quality permits.
+- Reserve image dimensions.
+- Lazy-load noncritical below-the-fold imagery.
+- Do not lazy-load an image that becomes the LCP element.
+- Avoid unnecessary external image requests.
+- Avoid unnecessary web fonts.
+
+### JavaScript and dependencies
+
+- Use minimal client-side JavaScript.
+- Prefer native browser functionality.
+- Avoid large animation libraries.
+- Avoid global state management unless necessary.
+- Avoid unnecessary third-party SDKs.
+- Avoid redundant UI libraries.
+- Preserve a lightweight production dependency graph.
+
+Agent skills are development references, not visitor-facing runtime dependencies.
+
+Do not add skill installers, skill scripts, or skill repositories to the production application bundle.
+
+### Maintainability
+
+Use:
+
+- Focused components.
+- Clear names.
+- Semantic tokens.
+- Centralized membership configuration.
+- Minimal state.
+- Predictable behavior.
+- Appropriate comments.
+- Existing platform build conventions.
+
+Keep the architecture proportionate to a single landing page.
+
+### Security and privacy
+
+- No unnecessary data collection.
+- No secret exposure.
+- No unauthorized external requests.
+- No unsafe query parameter handling.
+- No unnecessary permissions.
+- No automatic paid services.
+- No public exposure of development-only files.
+
+The production website must not expose agent instructions, internal strategy documents, skill files, or private development context.
+
+---
+
+## 26. Copywriting and persuasion standards
+
+Apply copywriting, copy-editing, marketing-psychology, and influence-psychology.
+
+Every visible claim must be:
+
+- Clear.
+- Specific.
+- Relevant.
+- Truthful.
+- Supportable.
+- Understandable to a nontechnical business owner.
+
+Evaluate each major claim:
+
+1. Can the reader picture what it means?
+2. Can the claim be verified?
+3. Does it communicate something meaningful about the offer?
+4. Does it help the visitor make an informed decision?
+
+Avoid:
+
+- Generic AI-generated language.
+- Em dashes.
+- Stacked negations.
+- Formulaic contrast statements.
+- Excessive adjectives.
+- Artificial urgency.
+- Fear-based messaging.
+- Unsupported productivity claims.
+- Guaranteed results.
+- Fake social proof.
+- Fabricated testimonials.
+- Invented member activity.
+
+Avoid filler uses of:
+
+- Unlock.
+- Supercharge.
+- Revolutionize.
+- Leverage.
+- Seamless.
+- Cutting-edge.
+- Game-changing.
+- Transformative.
+- Next-level.
+
+Use ethical persuasion through:
+
+- Clarity.
+- Authentic authority.
+- Reciprocity.
+- Shared identity.
+- Risk reduction.
+- Appropriate commitment.
+- Transparent expectations.
+- Cognitive ease.
+- Objection resolution.
+- Progressive disclosure.
+
+Every persuasive technique must remain acceptable if explained openly to the visitor.
+
+---
+
+## 27. Implementation permissions
+
+Authorized:
+
+- Create a new Google AI Studio web project.
+- Install or load the 23 selected skills within available project capabilities.
+- Retrieve relevant public skill source files.
+- Create development-only reference documentation.
+- Implement the complete frontend.
+- Build the six approved content sections.
+- Implement the approved copy.
+- Create a coherent design system.
+- Use authentic supplied assets.
+- Implement responsive behavior.
+- Implement accessible interactions.
+- Connect membership CTAs.
+- Preserve approved UTM parameters.
+- Implement metadata.
+- Implement accurate structured data.
+- Create a branded static sharing image.
+- Establish analytics readiness.
+- Run non-destructive tests.
+- Correct discovered issues.
+- Deliver the private preview.
+
+Not authorized:
+
+- Deploying to Cloud Run.
+- Publishing the website.
+- Publicly sharing the project.
+- Connecting a custom domain.
+- Changing DNS.
+- Modifying clockout.us.
+- Modifying another project.
+- Creating or modifying Whop products.
+- Creating membership plans.
+- Creating checkout.
+- Activating Pro.
+- Changing Whop settings.
+- Creating authentication.
+- Provisioning Firebase.
+- Creating databases.
+- Activating paid APIs.
+- Using runtime Gemini inference.
+- Creating new cloud services.
+- Purchasing assets.
+- Granting additional permissions.
+- Installing global skills.
+- Linking or pushing to external repositories without approval.
+- Contacting prospects.
+- Sending invitations.
+- Sending marketing emails.
+- Publishing social content.
+- Launching campaigns.
+- Fabricating evidence.
+
+Do not stop for minor missing information.
+
+Use conservative, professional fallbacks.
+
+Stop only when proceeding would require an unauthorized action, materially false claim, or unacceptable implementation risk.
+
+---
+
+## 28. Execution sequence
+
+Complete the following phases within one comprehensive execution wherever technically supported.
+
+### Phase 1: Preflight
+
+- Inspect actual Google AI Studio capabilities.
+- Confirm available tools.
+- Prepare the 23 skills using the supported methods.
+- Verify actual installation or reference-loading status.
+- Establish the product marketing context.
+- Establish the design context.
+- Identify material missing assets or constraints.
+
+Do not return a separate plan for approval unless a material blocker requires it.
+
+### Phase 2: Offer and conversion review
+
+Apply:
+
+- hundred-million-offers.
+- product-marketing.
+- community-marketing.
+- offers.
+- marketing-psychology.
+- influence-psychology.
+- conversion-optimization.
+- cro-methodology.
+- cro.
+- signup.
+
+Validate the approved positioning and conversion journey.
+
+Do not expand the offer beyond approved commitments.
+
+### Phase 3: Design system
+
+Apply:
+
+- impeccable.
+- frontend-ui-engineering.
+- better-ui.
+
+Establish the visual direction, typography, color, layout, components, and interaction rules.
+
+Do not generate multiple competing design concepts.
+
+### Phase 4: Website implementation
+
+Build:
+
+- Header.
+- Hero.
+- Practical AI topics.
+- Immediate-value educational exercise.
+- Membership journey.
+- Audience section.
+- FAQ.
+- Final CTA.
+- Footer.
+- Sticky mobile CTA.
+
+Use the approved copy.
+
+### Phase 5: Functional implementation
+
+Implement:
+
+- Membership links.
+- Safe UTM handling.
+- Accessible FAQ interactions.
+- Responsive layouts.
+- Sticky CTA behavior.
+- Keyboard interactions.
+- Appropriate focus states.
+
+### Phase 6: Technical implementation
+
+Apply:
+
+- seo-audit.
+- ai-seo.
+- schema.
+- analytics.
+- fixing-accessibility.
+
+Complete:
+
+- Metadata.
+- Structured data.
+- Search readiness.
+- Social sharing assets.
+- Draft indexing controls.
+- Analytics readiness.
+- Accessibility.
+- Performance optimization.
+
+### Phase 7: Integrated visual refinement
+
+Use Impeccable as the primary review authority.
+
+Apply its relevant current capabilities associated with:
+
+- Critique.
+- Audit.
+- Typeset.
+- Layout.
+- Distill.
+- Adapt.
+- Optimize.
+- Polish.
+
+Apply better-ui to component-level refinement.
+
+Evaluate the actual rendered result, not merely the source code.
+
+### Phase 8: Functional and responsive testing
+
+Test the website at representative viewport widths.
+
+Inspect:
+
+- Layout.
+- Typography.
+- CTA placement.
+- Links.
+- FAQ.
+- Sticky CTA.
+- Keyboard access.
+- Runtime behavior.
+- Console errors.
+- Metadata.
+- Structured data.
+- Build output.
+
+Use only available testing capabilities.
+
+Do not invent screenshot inspections or test results.
+
+### Phase 9: Correct issues
+
+Prioritize:
+
+1. Incorrect or misleading claims.
+2. Broken membership navigation.
+3. Mobile usability failures.
+4. Accessibility failures.
+5. Build and runtime failures.
+6. Visual hierarchy problems.
+7. Incorrect metadata.
+8. Performance regressions.
+9. Component-level visual inconsistencies.
+
+Correct material issues within the authorized scope.
+
+### Phase 10: Final handoff
+
+Deliver the private website preview and implementation report.
+
+Do not publish or begin another open-ended optimization cycle after satisfying the acceptance criteria.
+
+---
+
+## 29. Token, quota, and execution efficiency
+
+Optimize for high-quality results with minimal unnecessary computation.
+
+Do not:
+
+- Install all skills from each repository.
+- Run 23 independent end-to-end workflows.
+- Read unrelated skill references.
+- Repeat established strategic research.
+- Regenerate approved copy.
+- Build multiple design alternatives.
+- Create unnecessary documentation.
+- Generate unnecessary images.
+- Install redundant dependencies.
+- Create speculative features.
+- Repeatedly run identical tests.
+- Invoke external paid APIs.
+- Purchase additional quota.
+- Bypass platform restrictions.
+
+Use progressive skill loading.
+
+Read the relevant skill and its supporting references when beginning the corresponding phase.
+
+Reuse findings from previous phases.
+
+Maintain one authoritative offer, one design system, and one implementation.
+
+Apply overlapping guidance once.
+
+Prefer high-impact corrections rather than perpetual polishing.
+
+Do not sacrifice meaningful verification merely to save tokens.
+
+---
+
+## 30. Final quality assurance and acceptance criteria
+
+Perform a complete review of the website, section by section and component by component.
+
+### A. Skill preparation
+
+- All 23 skills are accounted for.
+- Actual installation or loading status is recorded.
+- Relevant supporting references were consulted where accessible.
+- Unsupported capabilities are disclosed.
+- No unauthorized global installation occurred.
+- Skills are not included in the production frontend bundle.
+
+### B. Positioning and offer
+
+- AI education is the primary positioning.
+- Networking is secondary.
+- The target audience is immediately identifiable.
+- The transformation is understandable.
+- Free membership has standalone value.
+- Practical business examples are specific.
+- The page provides immediate educational value.
+- Pro does not distract from free membership.
+- No unconfirmed resources are advertised.
+
+### C. Five-second comprehension
+
+The initial viewport should communicate:
+
+- What the community is.
+- Who it serves.
+- What problems it helps address.
+- That membership is free.
+- That Clockout hosts it.
+- What action to take next.
+
+Treat this as a design review criterion.
+
+Do not claim actual user testing occurred without real participants.
+
+### D. Copy and credibility
+
+- Approved copy is present.
+- Major objections are addressed.
+- Founder information is accurate.
+- No fabricated testimonials.
+- No fake member counts.
+- No unsupported results.
+- No unsupported guarantees.
+- No unsupported payment-card claims.
+- No unsupported privacy claims.
+- No unnecessary marketing jargon.
+- No misleading resource descriptions.
+
+### E. Visual design
+
+- The visual identity is coherent.
+- The design has a recognizable point of view.
+- Typography is readable.
+- Hierarchy is strong.
+- Spacing is intentional.
+- Optical alignment is consistent.
+- Surface treatments are restrained.
+- CTA prominence is clear.
+- Generic AI aesthetics are avoided.
+- Excessive cards and decorative complexity are avoided.
+- The visual experience feels professionally designed.
+
+### F. Responsive behavior
+
+- Mobile layouts are functional.
+- Tablet layouts are functional.
+- Desktop layouts are functional.
+- No horizontal overflow.
+- Natural text wrapping.
+- Appropriate content density.
+- Appropriate touch targets.
+- Correct sticky CTA behavior.
+- Safe-area insets are respected.
+- No important content is obstructed.
+
+### G. Accessibility
+
+- Exactly one H1.
+- Logical heading hierarchy.
+- Semantic landmarks.
+- Working skip link.
+- Keyboard-accessible controls.
+- Visible focus states.
+- Accessible FAQ.
+- Appropriate color contrast.
+- Appropriate image alternative text.
+- Reduced-motion support.
+- Zoom and reflow support.
+
+### H. Whop integration
+
+- Every membership CTA uses the correct existing destination.
+- Membership navigation works.
+- Supported campaign parameters are preserved.
+- No duplicate signup system exists.
+- No membership database exists.
+- No new checkout exists.
+- No new Whop products exist.
+- No paid membership functionality exists.
+- Unverified signup details are reported.
+
+### I. Technical quality
+
+- The project builds successfully.
+- No material runtime errors.
+- No material console errors.
+- No broken required links.
+- No missing required assets.
+- Correct metadata.
+- Configured social sharing image.
+- Accurate structured data.
+- Appropriate draft indexing.
+- No unnecessary dependencies.
+- Performance measured accurately where possible.
+
+### J. Analytics
+
+- Tracking is connected only when authorized.
+- CTA event definitions are correct.
+- CTA locations are distinguishable.
+- Duplicate events are avoided.
+- Tracking does not block navigation.
+- CTA clicks are not misrepresented as completed memberships.
+- Measurement limitations are documented.
+
+### K. Cost and infrastructure
+
+- No runtime Gemini API dependency.
+- No unnecessary AI inference.
+- No Firebase provisioning.
+- No database.
+- No authentication.
+- No unauthorized paid services.
+- No unnecessary cloud infrastructure.
+- No agent skill runtime dependencies.
+
+### L. Authorization
+
+- The website remains unpublished.
+- The project remains private.
+- No domain configuration occurred.
+- No DNS changes occurred.
+- No existing website was modified.
+- No Whop settings changed.
+- No marketing campaigns launched.
+- No unauthorized external actions occurred.
+
+### Verification statuses
+
+Use:
+
+PASS:
+Actually tested and passed.
+
+FAIL:
+Actually tested and failed.
+
+NOT TESTED:
+Required test could not be performed.
+
+NOT APPLICABLE:
+Requirement genuinely does not apply.
+
+Do not mark an unperformed test as passed.
+
+Do not claim that theoretical compliance is verified compliance.
+
+Resolve failures within the authorized scope before declaring implementation complete.
+
+---
+
+## 31. Remaining launch prerequisites
+
+Distinguish website implementation readiness from community operational readiness.
+
+### Community readiness
+
+The founder must confirm:
+
+- A useful Start Here experience.
+- Approximately 5 to 10 meaningful initial posts.
+- Community guidelines.
+- Appropriate visibility and privacy settings.
+- A clear first member action.
+- Sustainable engagement expectations.
+- Initial founding-member recruitment.
+- Sufficient actual member value.
+
+### Membership readiness
+
+The founder must confirm:
+
+- Correct free membership destination.
+- Actual logged-out signup process.
+- Payment-card requirements.
+- Account creation requirements.
+- App installation requirements.
+- iPhone and Android signup testing.
+
+### Website readiness
+
+The founder must confirm:
+
+- Authentic founder assets.
+- Approved branding.
+- Verified contact information.
+- Applicable privacy policy.
+- Applicable terms.
+- Final public URL.
+- Canonical URL.
+- Indexing configuration.
+- Social sharing previews.
+- Approved analytics.
+- Final publication approval.
+
+Do not execute these external launch activities.
+
+---
+
+## 32. Assumptions and fallback decisions
+
+This is a greenfield project.
+
+There is no previous landing page implementation to preserve.
+
+The following may be unavailable or unverified:
+
+- Native Google AI Studio third-party skill installation.
+- Agent Skills automatic discovery.
+- Terminal execution.
+- GitHub retrieval.
+- Complete external skill references.
+- Authentic founder photography.
+- Clockout design tokens.
+- Applicable legal documents.
+- Current Whop signup details.
+- Existing community resources.
+- Member activity.
+- Approved analytics.
+- Final production website address.
+
+Use conservative fallbacks.
+
+Do not invent information.
+
+The website must remain buildable without access to the external skill repositories.
+
+The public-facing identity "AI for Stateline Business Owners" does not authorize renaming the existing Whop product.
+
+The suggested clockout.us/community address does not authorize domain configuration or modification of the existing Clockout website.
+
+The proposed community operating model requires founder confirmation before broad promotion.
+
+---
+
+## 33. Final implementation report
+
+After implementation, verification, and correction, provide a concise report.
+
+### 1. Preview
+
+- Google AI Studio project preview link or available preview access.
+- Confirmation that the website has not been published.
+- Confirmation that the project has not been publicly shared.
+
+### 2. Skill manifest
+
+For all 23 skills, report:
+
+- Skill name.
+- Source repository.
+- Installation or loading status.
+- Whether relevant source instructions were read.
+- How the skill materially contributed.
+- Any compatibility limitation.
+
+Clearly distinguish native installation from manually loaded project context.
+
+### 3. Completed implementation
+
+Summarize:
+
+- Landing page structure.
+- Offer presentation.
+- Design system.
+- Visual refinements.
+- Responsive behavior.
+- Functional implementation.
+- Accessibility.
+- SEO.
+- Analytics readiness.
+- Performance.
+
+### 4. Design quality review
+
+Summarize the final integrated review using:
+
+- Impeccable.
+- Better UI.
+- Frontend UI Engineering.
+- Fixing Accessibility.
+
+Identify the most important verified improvements.
+
+Do not claim a particular design score unless the scoring method is defined and actually applied.
+
+### 5. Verification results
+
+Report actual statuses for:
+
+- Build.
+- Runtime.
+- Mobile.
+- Tablet.
+- Desktop.
+- Accessibility.
+- CTA navigation.
+- Sticky mobile CTA.
+- Metadata.
+- Structured data.
+- Analytics.
+- Performance.
+- Draft indexing.
+
+Include actual measurements where available.
+
+### 6. Whop integration
+
+Confirm:
+
+- Exact membership destination.
+- CTA locations.
+- Verified signup requirements.
+- Verified attribution behavior.
+- Unverified membership details.
+- No Whop product or settings changes.
+
+### 7. Cost and architecture
+
+Confirm:
+
+- No runtime Gemini API dependency.
+- No paid API activation.
+- No unnecessary backend.
+- No database.
+- No authentication.
+- No Firebase provisioning.
+- No deployment.
+- No unauthorized infrastructure.
+
+### 8. Exceptions and decisions
+
+Identify:
+
+- Material copy changes.
+- Design or technical decisions beyond the specification.
+- Missing assets.
+- Unresolved placeholders.
+- Failed tests.
+- Unperformed tests.
+- Unavailable skills.
+- Platform limitations.
+
+### 9. Remaining launch prerequisites
+
+List only what requires founder action or approval.
+
+Clearly distinguish:
+
+- Website implementation complete.
+- Website verification complete.
+- Community operational readiness.
+- Public launch authorization.
+
+Do not describe the project as fully launch-ready unless its actual requirements have been verified.
+
+---
+
+## 34. Final execution directive
+
+Build the complete website from scratch now in Google AI Studio Build mode.
+
+Prepare and apply the 23 selected skills through supported, verifiable methods.
+
+Use hundred-million-offers as the primary offer methodology.
+
+Use community-marketing as the primary community methodology.
+
+Use conversion-optimization as the primary conversion methodology.
+
+Use copywriting and copy-editing as the messaging quality authorities.
+
+Use Impeccable as the primary visual design authority.
+
+Use frontend-ui-engineering as the frontend implementation authority.
+
+Use better-ui for component-level visual refinement.
+
+Use fixing-accessibility for accessibility implementation and review.
+
+Do not execute redundant workflows.
+
+Do not create another community.
+
+Do not create another membership system.
+
+Use the existing free Whop membership as the sole primary conversion destination.
+
+The finished website should make a busy local business owner think:
+
+"This is relevant to my business. I can understand it. I know where to start, and joining is worth my time."
+
+Prioritize:
+
+1. Genuine member value.
+2. Clear positioning.
+3. A compelling free membership offer.
+4. Trust.
+5. Conversion effectiveness.
+6. Distinctive professional design.
+7. Exceptional mobile usability.
+8. Accessibility.
+9. Performance.
+10. Simplicity and maintainability.
+11. Cost efficiency.
+
+Complete the authorized implementation.
+
+Inspect the actual result.
+
+Correct discovered issues.
+
+Provide the finished private preview and final implementation report.
+
+Do not publish.
